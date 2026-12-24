@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.svg" alt="SCRAPPY" width="500" />
+  <img src="assets/logo.svg" alt="SCRAPPY" width="680" />
   <p>A CLI tool that discovers, cleans, and exports upcoming in-person Bengaluru events straight to your Downloads folder.</p>
 </div>
 
