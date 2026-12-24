@@ -1,0 +1,1732 @@
+platforms:
+- id: luma
+  name: Luma
+  aliases:
+  - Lu.ma
+  - Luma
+  tier: 1
+  url: https://lu.ma/bengaluru
+  category: tech
+  auth_required: false
+- id: devfolio
+  name: Devfolio
+  tier: 1
+  url: https://devfolio.co/hackathons
+  category: hackathon
+  auth_required: false
+- id: unstop
+  name: Unstop
+  aliases:
+  - Dare2Compete
+  tier: 1
+  url: https://unstop.com/hackathons
+  category: hackathon
+  auth_required: false
+- id: meetup
+  name: Meetup
+  aliases:
+  - Meetup Bangalore
+  - Bangalore Weekend Hangout
+  - DARLing Meetup
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru
+  category: community
+  auth_required: false
+- id: eventbrite
+  name: Eventbrite
+  tier: 1
+  url: https://www.eventbrite.com/d/india--bengaluru/all-events/
+  category: general
+  auth_required: false
+  aliases:
+  - Eventbrite
+- id: gdg
+  name: Google Developer Groups
+  aliases:
+  - GDG Community
+  - GDG Bengaluru
+  - Google Developer Groups (GDG) Bengaluru
+  tier: 1
+  url: https://gdg.community.dev/gdg-bangalore/
+  category: tech
+  auth_required: false
+- id: gdg_cloud_bengaluru
+  name: GDG Cloud Bengaluru
+  tier: 1
+  url: https://gdg.community.dev/gdg-cloud-bengaluru/
+  category: tech
+  auth_required: false
+  aliases:
+  - Google Cloud Community – Bengaluru
+- id: cncf_bengaluru
+  name: CNCF Bengaluru
+  tier: 1
+  url: https://community.cncf.io/bengaluru/
+  category: tech
+  auth_required: false
+- id: atlassian_community_bengaluru
+  name: Atlassian Community Bengaluru
+  tier: 1
+  url: https://ace.atlassian.com/bangalore/
+  category: tech
+  auth_required: false
+- id: elastic_user_group_bengaluru
+  name: Elastic User Group Bengaluru
+  tier: 1
+  url: https://community.elastic.co/bengaluru/
+  category: tech
+  auth_required: false
+- id: foss_united_bengaluru
+  name: FOSS United Bengaluru
+  tier: 1
+  url: https://fossunited.org/c/bengaluru
+  category: tech
+  auth_required: false
+- id: hasgeek
+  name: HasGeek
+  tier: 1
+  url: https://hasgeek.com/
+  category: tech
+  auth_required: false
+- id: echai_ventures
+  name: eChai Ventures
+  tier: 2
+  url: https://echai.ventures/cities/bengaluru
+  category: startup
+  auth_required: false
+- id: dorahacks
+  name: DoraHacks
+  tier: 1
+  url: https://dorahacks.io/hackathon
+  category: hackathon
+  auth_required: false
+- id: confs_tech
+  name: Confs.tech
+  tier: 1
+  url: https://confs.tech/
+  category: tech
+  auth_required: false
+- id: sessionize
+  name: Sessionize
+  tier: 1
+  url: https://sessionize.com/
+  category: tech
+  auth_required: false
+- id: github_events
+  name: GitHub Events
+  tier: 1
+  url: https://github.com/explore
+  category: tech
+  auth_required: false
+- id: allevents
+  name: AllEvents
+  aliases:
+  - AllEvents Bangalore
+  - AllEvents
+  tier: 2
+  url: https://allevents.in/bangalore/all
+  category: general
+  auth_required: false
+- id: townscript
+  name: Townscript
+  aliases:
+  - Townscript Sports
+  tier: 3
+  url: https://www.townscript.com/in/bangalore
+  category: general
+  auth_required: false
+- id: meraevents
+  name: MeraEvents
+  tier: 3
+  url: https://www.meraevents.com/bangalore-events
+  category: general
+  auth_required: false
+- id: explara
+  name: Explara
+  tier: 2
+  url: https://www.explara.com/bangalore
+  category: general
+  auth_required: false
+- id: 10times
+  name: 10times
+  tier: 3
+  url: https://10times.com/bangalore-in
+  category: conference
+  auth_required: false
+- id: india_running
+  name: India Running
+  tier: 2
+  url: https://www.indiarunning.com/
+  category: sports
+  auth_required: false
+- id: whatshot
+  name: WhatsHot
+  tier: 3
+  url: https://www.whatshot.in/bangalore
+  category: lifestyle
+  auth_required: false
+- id: conference_alerts
+  name: Conference Alerts
+  aliases:
+  - AllConferenceAlert
+  - World Conference Alerts
+  tier: 2
+  url: https://conferencealerts.com/show-event?city=Bangalore
+  category: conference
+  auth_required: false
+- id: tradeindia_events
+  name: TradeIndia Events
+  tier: 2
+  url: https://www.tradeindia.com/tradeshows/bangalore.html
+  category: conference
+  auth_required: false
+- id: eventsflare
+  name: Eventsflare
+  tier: 2
+  url: https://eventsflare.com/
+  category: general
+  auth_required: false
+- id: eventz
+  name: Eventz
+  tier: 2
+  url: https://eventz.co.in/
+  category: general
+  auth_required: false
+- id: ticgetz
+  name: Ticgetz
+  tier: 2
+  url: https://ticgetz.com/
+  category: general
+  auth_required: false
+- id: ticketsque
+  name: TicketsQue
+  tier: 2
+  url: https://www.ticketsque.com/
+  category: general
+  auth_required: false
+- id: blr_connect
+  name: BLR Connect
+  tier: 2
+  url: https://blrconnect.com/
+  category: community
+  auth_required: false
+  enabled: false
+- id: luru
+  name: LURU
+  tier: 2
+  url: https://luru.in/
+  category: lifestyle
+  auth_required: false
+- id: blr_today
+  name: BLR.today
+  tier: 2
+  url: https://blr.today/
+  category: lifestyle
+  auth_required: false
+  aliases:
+  - BLR.today – Event Calendars
+- id: putting_scene
+  name: Putting Scene
+  tier: 2
+  url: https://puttingscene.com/
+  category: lifestyle
+  auth_required: false
+- id: offlyn
+  name: Offlyn
+  tier: 2
+  url: https://offlyn.club/
+  category: lifestyle
+  auth_required: false
+  enabled: false
+- id: tonight_is
+  name: Tonight.is
+  tier: 2
+  url: https://tonight.is/
+  category: nightlife
+  auth_required: false
+- id: spotinga
+  name: Spotinga
+  tier: 2
+  url: https://spotinga.com/
+  category: sports
+  auth_required: false
+- id: indiaeve
+  name: Indiaeve
+  tier: 2
+  url: https://indiaeve.com/
+  category: general
+  auth_required: false
+- id: inticket
+  name: inTicket
+  tier: 2
+  url: https://inticket.in/
+  category: general
+  auth_required: false
+- id: reticket
+  name: Reticket
+  tier: 2
+  url: https://reticket.in/
+  category: general
+  auth_required: false
+- id: esanchari
+  name: eSanchari
+  tier: 2
+  url: https://esanchari.com/
+  category: travel
+  auth_required: false
+- id: hack2skill
+  name: Hack2Skill
+  tier: 2
+  url: https://hack2skill.com/
+  category: hackathon
+  auth_required: false
+- id: mlh
+  name: MLH (Major League Hacking)
+  tier: 2
+  url: https://mlh.io/seasons/2026/events
+  category: hackathon
+  auth_required: false
+- id: hackquest
+  name: HackQuest
+  tier: 2
+  url: https://www.hackquest.io/en/hackathons
+  category: hackathon
+  auth_required: false
+- id: aws_user_groups
+  name: AWS User Groups
+  tier: 2
+  url: https://aws.amazon.com/developer/community/usergroups/
+  category: tech
+  auth_required: false
+- id: ai_tinkerers
+  name: AI Tinkerers
+  tier: 2
+  url: https://bangalore.aitinkerers.org/
+  category: tech
+  auth_required: false
+  aliases:
+  - AI Tinkerers
+- id: dev_to
+  name: Dev.to
+  tier: 2
+  url: https://dev.to/
+  category: tech
+  auth_required: false
+- id: hugging_face
+  name: Hugging Face
+  tier: 2
+  url: https://huggingface.co/events
+  category: tech
+  auth_required: false
+- id: techevents_online
+  name: TechEvents.online
+  tier: 2
+  url: https://techevents.online/
+  category: tech
+  auth_required: false
+- id: startup_grind
+  name: Startup Grind
+  tier: 2
+  url: https://www.startupgrind.com/bangalore/
+  category: startup
+  auth_required: false
+  aliases:
+  - Startup Grind Bengaluru
+- id: tie_bangalore
+  name: TiE Bangalore
+  tier: 2
+  url: https://bangalore.tie.org/events/
+  category: startup
+  auth_required: false
+  aliases:
+  - TiE Bangalore Events
+- id: headstart_network
+  name: Headstart Network
+  tier: 2
+  url: https://headstart.in/events
+  category: startup
+  auth_required: false
+  aliases:
+  - Headstart Network Events
+- id: nasscom
+  name: Nasscom
+  tier: 2
+  url: https://nasscom.in/events
+  category: tech
+  auth_required: false
+  aliases:
+  - NASSCOM Events
+- id: f6s
+  name: F6S
+  tier: 2
+  url: https://www.f6s.com/events
+  category: startup
+  auth_required: false
+  aliases:
+  - F6S Events
+- id: startup_india
+  name: Startup India
+  tier: 2
+  url: https://www.startupindia.gov.in/
+  category: startup
+  auth_required: false
+  aliases:
+  - Startup India Events
+- id: entrepreneur_first
+  name: Entrepreneur First
+  tier: 2
+  url: https://www.joinef.com/events/
+  category: startup
+  auth_required: false
+  aliases:
+  - Entrepreneur First Events
+- id: yc_events
+  name: Y Combinator Events
+  tier: 2
+  url: https://www.ycombinator.com/events
+  category: startup
+  auth_required: false
+- id: google_for_startups
+  name: Google for Startups
+  tier: 2
+  url: https://startup.google.com/events/
+  category: startup
+  auth_required: false
+  aliases:
+  - Google for Startups Events
+- id: b2bangalore
+  name: B2Bangalore
+  tier: 2
+  url: https://b2bangalore.com/
+  category: community
+  auth_required: false
+- id: the_product_folks
+  name: The Product Folks
+  tier: 2
+  url: https://www.theproductfolks.com/events
+  category: startup
+  auth_required: false
+  aliases:
+  - The Product Folks Events
+- id: saasboomi
+  name: SaaSBoomi
+  tier: 2
+  url: https://saasboomi.com/events/
+  category: startup
+  auth_required: false
+- id: adplist
+  name: ADPList
+  tier: 2
+  url: https://adplist.org/explore
+  category: tech
+  auth_required: false
+- id: bangalore_weekend_hangout
+  name: Bangalore Weekend Hangout
+  tier: 2
+  url: https://www.meetup.com/topics/bangalore/
+  category: community
+  auth_required: false
+- id: thrillophilia
+  name: Thrillophilia
+  tier: 2
+  url: https://www.thrillophilia.com/cities/bangalore
+  category: travel
+  auth_required: false
+- id: aicte
+  name: AICTE
+  tier: 2
+  url: https://www.aicte-india.org/
+  category: education
+  auth_required: false
+  enabled: false
+- id: collegedunia
+  name: CollegeDunia
+  tier: 2
+  url: https://collegedunia.com/
+  category: education
+  auth_required: false
+- id: youth4work
+  name: Youth4work
+  tier: 2
+  url: https://www.youth4work.com/
+  category: education
+  auth_required: false
+- id: ieee
+  name: IEEE
+  tier: 2
+  url: https://events.vtools.ieee.org/
+  category: tech
+  auth_required: false
+- id: acm
+  name: ACM
+  tier: 2
+  url: https://www.acm.org/conferences
+  category: tech
+  auth_required: false
+- id: nss
+  name: NSS
+  tier: 2
+  url: https://nss.gov.in/
+  category: community
+  auth_required: false
+- id: bhaago_india
+  name: Bhaago India
+  tier: 2
+  url: https://bhaagoindia.com/
+  category: sports
+  auth_required: false
+- id: eventshigh
+  name: EventsHigh
+  tier: 2
+  url: https://www.eventshigh.com/bangalore
+  category: general
+  auth_required: false
+- id: eventalways
+  name: EventAlways
+  tier: 2
+  url: https://www.eventalways.com/bangalore
+  category: conference
+  auth_required: false
+- id: eventful
+  name: Eventful
+  tier: 2
+  url: https://eventful.com/
+  category: general
+  auth_required: false
+  enabled: false
+- id: eventswow
+  name: Eventswow
+  tier: 2
+  url: https://eventswow.com/
+  category: general
+  auth_required: false
+- id: event_listings_india
+  name: Event Listings India
+  tier: 2
+  url: https://eventlistingsindia.com/
+  category: general
+  auth_required: false
+  enabled: false
+- id: events_in_india
+  name: Events in India
+  tier: 2
+  url: https://eventsinindia.com/
+  category: general
+  auth_required: false
+  enabled: false
+- id: bookmyshow
+  name: BookMyShow
+  aliases:
+  - BookMyShow Bengaluru
+  tier: 3
+  url: https://in.bookmyshow.com/explore/events-bengaluru
+  category: entertainment
+  auth_required: false
+- id: district
+  name: District by Zomato
+  aliases:
+  - Paytm Insider (now District)
+  - District
+  - Insider
+  - Paytm Events
+  - Insider Communities
+  tier: 3
+  url: https://www.district.in/events/bengaluru
+  category: entertainment
+  auth_required: false
+- id: highape
+  name: HighApe
+  aliases:
+  - HighApe Bangalore
+  tier: 3
+  url: https://highape.com/bangalore/events
+  category: nightlife
+  auth_required: false
+- id: skillbox
+  name: Skillbox
+  tier: 3
+  url: https://www.skillboxes.com/events/city/bangalore
+  category: music
+  auth_required: false
+- id: urbanaut
+  name: Urbanaut
+  tier: 3
+  url: https://urbanaut.app/bengaluru
+  category: lifestyle
+  auth_required: false
+- id: fever
+  name: Fever
+  tier: 3
+  url: https://feverup.com/en/bengaluru
+  category: entertainment
+  auth_required: false
+- id: klook
+  name: Klook
+  tier: 3
+  url: https://www.klook.com/city/168-bengaluru-things-to-do/
+  category: travel
+  auth_required: false
+- id: bandsintown
+  name: Bandsintown
+  tier: 3
+  url: https://www.bandsintown.com/c/bengaluru-india
+  category: music
+  auth_required: false
+- id: songkick
+  name: Songkick
+  tier: 3
+  url: https://www.songkick.com/metro-areas/32265-india-bengaluru
+  category: music
+  auth_required: false
+- id: resident_advisor
+  name: Resident Advisor
+  tier: 3
+  url: https://ra.co/events/in/bangalore
+  category: music
+  auth_required: false
+- id: playo
+  name: Playo
+  tier: 3
+  url: https://playo.co/venues/bangalore
+  category: sports
+  auth_required: false
+- id: ticketgenie
+  name: Ticketgenie
+  tier: 3
+  url: https://ticketgenie.in/
+  category: sports
+  auth_required: false
+- id: tripadvisor
+  name: Tripadvisor
+  tier: 3
+  url: https://www.tripadvisor.in/Attractions-g297628-Activities-Bengaluru_Bangalore_District_Karnataka.html
+  category: travel
+  auth_required: false
+- id: ticketmaster
+  name: Ticketmaster
+  tier: 3
+  url: https://www.ticketmaster.in/
+  category: entertainment
+  auth_required: false
+  enabled: false
+- id: dice
+  name: Dice
+  tier: 3
+  url: https://dice.fm/
+  category: music
+  auth_required: false
+- id: giglife
+  name: GigLife
+  tier: 3
+  url: https://giglife.com/
+  category: music
+  auth_required: false
+- id: sortmyscene
+  name: Sortmyscene
+  tier: 3
+  url: https://sortmyscene.com/bengaluru
+  category: nightlife
+  auth_required: false
+- id: linkedin_events
+  name: LinkedIn Events
+  aliases:
+  - LinkedIn
+  tier: 4
+  url: https://www.linkedin.com/events/
+  category: professional
+  auth_required: true
+- id: strava_clubs
+  name: Strava Clubs
+  tier: 4
+  url: https://www.strava.com/clubs/search
+  category: sports
+  auth_required: true
+- id: hackerearth
+  name: HackerEarth
+  tier: 4
+  url: https://www.hackerearth.com/challenges/
+  category: hackathon
+  auth_required: true
+- id: internshala
+  name: Internshala
+  tier: 4
+  url: https://internshala.com/
+  category: education
+  auth_required: true
+- id: microsoft_reactor
+  name: Microsoft Reactor
+  tier: 4
+  url: https://developer.microsoft.com/en-us/reactor/
+  category: tech
+  auth_required: true
+- id: product_hunt
+  name: Product Hunt
+  tier: 4
+  url: https://www.producthunt.com/
+  category: startup
+  auth_required: true
+- id: district_by_zomato
+  name: District by Zomato
+  tier: 3
+  url: https://www.district.in/events/
+  category: entertainment
+  auth_required: false
+  enabled: true
+  notes: Includes Paytm Insider
+  aliases:
+  - Paytm Insider (now District)
+  - Insider Communities
+  - District
+  - Insider
+  - Paytm Events
+- id: allevents_2
+  name: AllEvents
+  tier: 2
+  url: https://allevents.in/bangalore
+  category: general
+  auth_required: false
+  enabled: false
+  notes: Merged alias of allevents
+  aliases:
+  - AllEvents Bangalore
+- id: eventbrite_2
+  name: Eventbrite
+  tier: 1
+  url: https://www.eventbrite.com/d/india--bengaluru/events/
+  category: general
+  auth_required: false
+  enabled: false
+  notes: Merged alias of eventbrite
+- id: highape_2
+  name: HighApe
+  tier: 3
+  url: https://highape.com/bangalore
+  category: entertainment
+  auth_required: false
+  enabled: true
+  notes: Nightlife & general
+  aliases:
+  - HighApe Bangalore
+- id: urbanaut_2
+  name: Urbanaut
+  tier: 3
+  url: https://urbanaut.app/
+  category: experiences
+  auth_required: false
+  enabled: true
+  notes: Curated experiences
+- id: luma_2
+  name: Luma
+  tier: 1
+  url: https://lu.ma/bangalore
+  category: tech / startup
+  auth_required: false
+  enabled: false
+  notes: Merged alias of luma
+  aliases:
+  - Lu.ma
+  - AI.Bharath.CLUB – Bengaluru
+  - BACH – Bengaluru
+- id: eventz_2
+  name: Eventz
+  tier: 2
+  url: https://eventz.in/
+  category: general
+  auth_required: false
+  enabled: true
+  notes: General
+  aliases:
+  - Eventz Bengaluru
+- id: meraevents_2
+  name: MeraEvents
+  tier: 3
+  url: https://www.meraevents.com/bangalore
+  category: general
+  auth_required: false
+  enabled: true
+  notes: JS-rendered
+- id: explara_2
+  name: Explara
+  tier: 2
+  url: https://in.explara.com/
+  category: general
+  auth_required: false
+  enabled: true
+  notes: General
+- id: luru_2
+  name: LURU
+  tier: 2
+  url: https://luru.app/
+  category: bengaluru event aggregators
+  auth_required: false
+  enabled: true
+  notes: Local listings
+- id: hackquest_2
+  name: HackQuest
+  tier: 2
+  url: https://www.hackquest.io/
+  category: hackathons
+  auth_required: false
+  enabled: true
+  notes: Hackathons
+- id: aws_user_groups_2
+  name: AWS User Groups
+  tier: 1
+  url: https://www.meetup.com/awsugblr/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: AWS UG Bengaluru
+  aliases:
+  - AWS User Group Bengaluru
+  - AWS User Group Bengaluru Meetup
+- id: ai_tinkerers_2
+  name: AI Tinkerers
+  tier: 2
+  url: https://bengaluru.aitinkerers.org/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: false
+  notes: Merged alias of ai_tinkerers
+- id: github_events_2
+  name: GitHub Events
+  tier: 1
+  url: https://github.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Official GitHub events
+- id: saasboomi_2
+  name: SaaSBoomi
+  tier: 2
+  url: https://saasboomi.org/events/
+  category: startup / product / founder communities
+  auth_required: false
+  enabled: true
+  notes: SaaS founder events
+  aliases:
+  - SaaSBoomi Events
+- id: adplist_2
+  name: ADPList
+  tier: 2
+  url: https://adplist.org/events
+  category: social / interest communities
+  auth_required: false
+  enabled: true
+  notes: Design & mentorship events
+- id: playo_2
+  name: Playo
+  tier: 3
+  url: https://playo.co/
+  category: sports
+  auth_required: false
+  enabled: true
+  notes: Sports & games
+- id: fever_2
+  name: Fever
+  tier: 3
+  url: https://feverup.com/
+  category: experiences
+  auth_required: false
+  enabled: true
+  notes: Curated experiences
+- id: klook_2
+  name: Klook
+  tier: 3
+  url: https://www.klook.com/en-IN/city/49-bangalore-things-to-do/
+  category: experiences
+  auth_required: false
+  enabled: true
+  notes: Activities & ticketing
+- id: songkick_2
+  name: Songkick
+  tier: 3
+  url: https://www.songkick.com/metro-areas/29413-india-bengaluru
+  category: music / nightlife
+  auth_required: false
+  enabled: true
+  notes: Live concerts
+- id: resident_advisor_2
+  name: Resident Advisor
+  tier: 3
+  url: https://ra.co/events/in/bengaluru
+  category: music / nightlife
+  auth_required: false
+  enabled: true
+  notes: Electronic music & club nights
+- id: giglife_2
+  name: GigLife
+  tier: 3
+  url: https://giglife.in/
+  category: music / nightlife
+  auth_required: false
+  enabled: false
+  notes: DNS unresolved (ERR_NAME_NOT_RESOLVED)
+- id: sortmyscene_2
+  name: Sortmyscene
+  tier: 3
+  url: https://www.sortmyscene.com/
+  category: music / nightlife
+  auth_required: false
+  enabled: true
+  notes: Nightlife & club events
+- id: strava_clubs_2
+  name: Strava Clubs
+  tier: 4
+  url: https://www.strava.com/clubs
+  category: sports
+  auth_required: true
+  enabled: true
+  notes: Auth-gated running clubs
+- id: townscript_sports
+  name: Townscript Sports
+  tier: 3
+  url: https://www.townscript.com/in/bangalore/sports
+  category: sports
+  auth_required: false
+  enabled: true
+  notes: Sports listings
+- id: eventshigh_2
+  name: EventsHigh
+  tier: 2
+  url: https://www.eventshigh.com/
+  category: general
+  auth_required: false
+  enabled: true
+  notes: General events
+- id: tradeindia_events_2
+  name: TradeIndia Events
+  tier: 2
+  url: https://www.tradeindia.com/tradeshows/
+  category: business / expos
+  auth_required: false
+  enabled: true
+  notes: Trade shows & expos
+- id: conference_alerts_2
+  name: Conference Alerts
+  tier: 2
+  url: https://conferencealerts.com/country-listing?country=India
+  category: academic / conferences
+  auth_required: false
+  enabled: true
+  notes: Academic conferences
+- id: allconferencealert
+  name: AllConferenceAlert
+  tier: 2
+  url: https://www.allconferencealert.com/bangalore.html
+  category: academic / conferences
+  auth_required: false
+  enabled: true
+  notes: Academic conferences
+- id: world_conference_alerts
+  name: World Conference Alerts
+  tier: 2
+  url: https://www.worldconferencealerts.com/india/bangalore
+  category: academic / conferences
+  auth_required: false
+  enabled: true
+  notes: Academic conferences
+- id: ooru
+  name: Ooru
+  tier: 2
+  url: https://www.ooru.org/
+  category: bengaluru event aggregators
+  auth_required: false
+  enabled: true
+  notes: Bengaluru event aggregator
+- id: hangout_in
+  name: Hangout.in
+  tier: 2
+  url: https://www.hangout.in/
+  category: bengaluru event aggregators
+  auth_required: false
+  enabled: true
+  notes: Bengaluru hangouts
+- id: matchroom
+  name: Matchroom
+  tier: 2
+  url: https://matchroom.in/
+  category: bengaluru event aggregators
+  auth_required: false
+  enabled: true
+  notes: Bengaluru event aggregator
+- id: cedat_events
+  name: CEDAT Events
+  tier: 1
+  url: https://lu.ma/cedat
+  category: bengaluru event aggregators
+  auth_required: false
+  enabled: true
+  notes: High-signal Luma organizer
+  aliases:
+  - CEDAT Startup Community
+- id: microsoft_learn_events
+  name: Microsoft Learn Events
+  tier: 3
+  url: https://events.microsoft.com/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: JS-heavy portal
+- id: microsoft_tech_community_events
+  name: Microsoft Tech Community Events
+  tier: 3
+  url: https://techcommunity.microsoft.com/t5/custom/page/page-id/Events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: JS-heavy portal
+- id: google_for_developers_events
+  name: Google for Developers Events
+  tier: 3
+  url: https://developers.google.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Google dev events
+- id: google_cloud_skills_boost_events
+  name: Google Cloud Skills Boost Events
+  tier: 3
+  url: https://cloud.google.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Google Cloud events
+- id: aws_events
+  name: AWS Events
+  tier: 3
+  url: https://aws.amazon.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events portal
+- id: aws_community_day_bengaluru
+  name: AWS Community Day Bengaluru
+  tier: 2
+  url: https://awscommunityday.in/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Annual community conference
+- id: ibm_community_events
+  name: IBM Community Events
+  tier: 3
+  url: https://community.ibm.com/community/user/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: ibm_developer_events
+  name: IBM Developer Events
+  tier: 3
+  url: https://developer.ibm.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+  aliases:
+  - IBM AI Developer Accelerator – Bengaluru
+- id: oracle_events
+  name: Oracle Events
+  tier: 3
+  url: https://www.oracle.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: oracle_developer_community
+  name: Oracle Developer Community
+  tier: 3
+  url: https://developer.oracle.com/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Developer portal
+- id: salesforce_events
+  name: Salesforce Events
+  tier: 3
+  url: https://www.salesforce.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: salesforce_developer_group_bengaluru
+  name: Salesforce Developer Group Bengaluru
+  tier: 1
+  url: https://trailblazercommunitygroups.com/salesforce-developer-group-bengaluru-india/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Trailblazer chapter
+- id: github_community
+  name: GitHub Community
+  tier: 3
+  url: https://github.com/orgs/community/discussions
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Community discussions
+- id: nvidia_developer_events
+  name: NVIDIA Developer Events
+  tier: 3
+  url: https://developer.nvidia.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: AI/GPU developer events
+- id: nvidia_deep_learning_institute_events
+  name: NVIDIA Deep Learning Institute Events
+  tier: 3
+  url: https://www.nvidia.com/en-us/training/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: DLI workshops
+- id: intel_events
+  name: Intel Events
+  tier: 3
+  url: https://www.intel.com/content/www/us/en/events/overview.html
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: intel_developer_zone
+  name: Intel Developer Zone
+  tier: 3
+  url: https://www.intel.com/content/www/us/en/developer/overview.html
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Developer events
+- id: cisco_events
+  name: Cisco Events
+  tier: 3
+  url: https://www.cisco.com/c/en/us/about/events.html
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: cisco_devnet_events
+  name: Cisco DevNet Events
+  tier: 3
+  url: https://developer.cisco.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: DevNet events
+- id: red_hat_events
+  name: Red Hat Events
+  tier: 3
+  url: https://www.redhat.com/en/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: red_hat_developer_events
+  name: Red Hat Developer Events
+  tier: 3
+  url: https://developers.redhat.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Developer events
+- id: sap_community_events
+  name: SAP Community Events
+  tier: 3
+  url: https://community.sap.com/t5/events/ct-p/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Community events
+- id: atlassian_community_events
+  name: Atlassian Community Events
+  tier: 1
+  url: https://ace.atlassian.com/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Bevy API
+- id: mongodb_events
+  name: MongoDB Events
+  tier: 3
+  url: https://www.mongodb.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: mongodb_user_group_bengaluru
+  name: MongoDB User Group Bengaluru
+  tier: 1
+  url: https://www.meetup.com/bengaluru-mongodb-user-group/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Meetup chapter
+- id: databricks_events
+  name: Databricks Events
+  tier: 3
+  url: https://www.databricks.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: snowflake_events
+  name: Snowflake Events
+  tier: 3
+  url: https://www.snowflake.com/en/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: elastic_events
+  name: Elastic Events
+  tier: 3
+  url: https://www.elastic.co/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: false
+  notes: Timeout 30s on domcontentloaded
+- id: postman_events
+  name: Postman Events
+  tier: 3
+  url: https://www.postman.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Developer events
+- id: postman_community
+  name: Postman Community
+  tier: 3
+  url: https://community.postman.com/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Community forum/events
+- id: cloudflare_events
+  name: Cloudflare Events
+  tier: 3
+  url: https://www.cloudflare.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: digitalocean_events
+  name: DigitalOcean Events
+  tier: 3
+  url: https://www.digitalocean.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Developer events
+- id: vercel_events
+  name: Vercel Events
+  tier: 3
+  url: https://vercel.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Developer events
+- id: supabase_community_events
+  name: Supabase Community Events
+  tier: 3
+  url: https://supabase.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Community events
+- id: docker_community_events
+  name: Docker Community Events
+  tier: 3
+  url: https://events.docker.com/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Bevy/community events
+- id: kubernetes_community_events
+  name: Kubernetes Community Events
+  tier: 1
+  url: https://kubernetes.io/community/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Community events
+- id: cncf_events
+  name: CNCF Events
+  tier: 1
+  url: https://events.linuxfoundation.org/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: LF / CNCF events
+- id: hashicorp_events
+  name: HashiCorp Events
+  tier: 3
+  url: https://www.hashicorp.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: jetbrains_events
+  name: JetBrains Events
+  tier: 3
+  url: https://www.jetbrains.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Developer events
+- id: figma_events
+  name: Figma Events
+  tier: 3
+  url: https://www.figma.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Design events
+- id: canva_events
+  name: Canva Events
+  tier: 3
+  url: https://www.canva.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Design events
+- id: meta_for_developers_events
+  name: Meta for Developers Events
+  tier: 3
+  url: https://developers.facebook.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Developer events
+- id: flipkart_grid_flipkart_tech_events
+  name: Flipkart GRiD / Flipkart Tech Events
+  tier: 3
+  url: https://www.flipkartcareers.com/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Annual tech/hackathon events
+- id: phonepe_tech_events
+  name: PhonePe Tech Events
+  tier: 3
+  url: https://tech.phonepe.com/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Engineering blog/events
+- id: razorpay_tech_events
+  name: Razorpay Tech Events
+  tier: 3
+  url: https://engineering.razorpay.com/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Engineering blog/events
+- id: swiggy_tech_events
+  name: Swiggy Tech Events
+  tier: 3
+  url: https://bytes.swiggy.com/
+  category: company / developer event channels
+  auth_required: false
+  enabled: false
+  notes: Timeout 30s on domcontentloaded
+- id: walmart_global_tech_events
+  name: Walmart Global Tech Events
+  tier: 3
+  url: https://tech.walmart.com/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate tech events
+- id: infosys_events
+  name: Infosys Events
+  tier: 3
+  url: https://www.infosys.com/newsroom/events.html
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: tcs_events
+  name: TCS Events
+  tier: 3
+  url: https://www.tcs.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: wipro_events
+  name: Wipro Events
+  tier: 3
+  url: https://www.wipro.com/events/
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: accenture_events
+  name: Accenture Events
+  tier: 3
+  url: https://www.accenture.com/in-en/about/events-index
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: deloitte_events
+  name: Deloitte Events
+  tier: 3
+  url: https://www.deloitte.com/global/en/events.html
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Corporate events
+- id: thoughtworks_events
+  name: Thoughtworks Events
+  tier: 3
+  url: https://www.thoughtworks.com/en-in/about-us/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Tech & GeekNight events
+- id: samsung_developer_events
+  name: Samsung Developer Events
+  tier: 3
+  url: https://developer.samsung.com/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Developer events
+- id: qualcomm_developer_events
+  name: Qualcomm Developer Events
+  tier: 3
+  url: https://www.qualcomm.com/developer/events
+  category: company / developer event channels
+  auth_required: false
+  enabled: true
+  notes: Developer events
+- id: rootconf
+  name: Rootconf
+  tier: 1
+  url: https://rootconf.in/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: HasGeek systems conf
+- id: pycon_india
+  name: PyCon India
+  tier: 2
+  url: https://in.pycon.org/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Annual Python conference
+- id: pydata_bengaluru
+  name: PyData Bengaluru
+  tier: 1
+  url: https://www.meetup.com/pydata-bangalore/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Meetup chapter
+- id: pyladies_bengaluru
+  name: PyLadies Bengaluru
+  tier: 1
+  url: https://www.meetup.com/pyladies-bangalore/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Meetup chapter
+- id: kubernetes_bangalore_meetup
+  name: Kubernetes Bangalore Meetup
+  tier: 1
+  url: https://www.meetup.com/kubernetes-bangalore/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Meetup chapter
+- id: owasp_bangalore
+  name: OWASP Bangalore
+  tier: 2
+  url: https://owasp.org/www-chapter-bangalore/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Cybersecurity chapter
+- id: null_bangalore
+  name: Null Bangalore
+  tier: 2
+  url: https://null.community/chapters/1-bangalore
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Open security community
+- id: isaca_bangalore_chapter
+  name: ISACA Bangalore Chapter
+  tier: 2
+  url: https://engage.isaca.org/bangalorechapter/home
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Security/governance chapter
+- id: ieee_bangalore_section
+  name: IEEE Bangalore Section
+  tier: 2
+  url: https://ieeebangalore.org/events/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Local IEEE chapter
+- id: acm_bengaluru
+  name: ACM Bengaluru
+  tier: 2
+  url: https://www.acm.org/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Local ACM chapter
+- id: linux_user_group_bengaluru
+  name: Linux User Group Bengaluru
+  tier: 2
+  url: https://www.ilug-blr.org/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Open source community
+- id: mozilla_india_community
+  name: Mozilla India Community
+  tier: 2
+  url: https://community.mozilla.org/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Open source community
+- id: microsoft_reactor_bengaluru_meetup
+  name: Microsoft Reactor Bengaluru Meetup
+  tier: 1
+  url: https://www.meetup.com/microsoft-reactor-bengaluru/
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Meetup chapter
+- id: bangalore_ai_developers_group
+  name: Bangalore AI Developers Group
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=AI
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Meetup AI search
+- id: data_science_network_bangalore
+  name: Data Science Network – Bangalore
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=data+science
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Meetup DS search
+- id: future_of_data_bangalore
+  name: Future of Data – Bangalore
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=data
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Meetup Data search
+- id: tech_insider_community_bengaluru
+  name: Tech Insider Community – Bengaluru
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=tech
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Meetup Tech search
+- id: devops_ai_bangalore
+  name: DevOps + AI Bangalore
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=devops
+  category: tech / open-source communities
+  auth_required: false
+  enabled: true
+  notes: Meetup DevOps search
+- id: global_startups_club
+  name: Global Startups Club
+  tier: 2
+  url: https://www.globalstartupsclub.com/
+  category: startup / product / founder communities
+  auth_required: false
+  enabled: true
+  notes: Startup networking
+- id: startlabs
+  name: StartLabs
+  tier: 2
+  url: https://startlabs.in/
+  category: startup / product / founder communities
+  auth_required: false
+  enabled: true
+  notes: Startup community
+- id: kaarya_events
+  name: Kaarya Events
+  tier: 3
+  url: https://kaarya.in/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: false
+  notes: DNS unresolved (ERR_NAME_NOT_RESOLVED)
+- id: away_center_events
+  name: away.center Events
+  tier: 3
+  url: https://away.center/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Community space
+- id: 91springboard_events
+  name: 91springboard Events
+  tier: 3
+  url: https://www.91springboard.com/events/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Coworking hub events
+- id: wework_india_events
+  name: WeWork India Events
+  tier: 3
+  url: https://wework.co.in/events
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Coworking hub events
+- id: bhive_events
+  name: BHIVE Events
+  tier: 3
+  url: https://bhiveworkspace.com/events/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Coworking hub events
+- id: indiqube_events
+  name: IndiQube Events
+  tier: 3
+  url: https://indiqube.com/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Coworking hub
+- id: the_executive_centre_events
+  name: The Executive Centre Events
+  tier: 3
+  url: https://www.executivecentre.com/en-in/events/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Workspace events
+- id: bangalore_international_centre_events
+  name: Bangalore International Centre Events
+  tier: 2
+  url: https://bangaloreinternationalcentre.org/events/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: High-signal talks & culture
+- id: jagriti_theatre_events
+  name: Jagriti Theatre Events
+  tier: 2
+  url: https://www.jagrititheatre.com/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Theatre & live performances
+- id: ranga_shankara_events
+  name: Ranga Shankara Events
+  tier: 2
+  url: https://www.rangashankara.org/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Theatre & cultural events
+- id: atta_galatta_events
+  name: Atta Galatta Events
+  tier: 2
+  url: https://www.attagalatta.com/events/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Bookstore & cultural hub
+- id: champaca_events
+  name: Champaca Events
+  tier: 2
+  url: https://champaca.in/pages/events
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Bookstore & literary events
+- id: lahe_lahe_events
+  name: Lahe Lahe Events
+  tier: 2
+  url: https://www.lahelahe.com/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Indiranagar community space
+- id: the_humming_tree_events
+  name: The Humming Tree Events
+  tier: 2
+  url: https://thehummingtree.com/
+  category: coworking / venues / community spaces
+  auth_required: false
+  enabled: true
+  notes: Live music venue
+- id: bangalore_chess_club
+  name: Bangalore Chess Club
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=chess
+  category: social / interest communities
+  auth_required: false
+  enabled: true
+  notes: Meetup chess search
+- id: bangalore_photography_group
+  name: Bangalore Photography Group
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=photography
+  category: social / interest communities
+  auth_required: false
+  enabled: true
+  notes: Meetup photo search
+- id: bangalore_board_games_meetup
+  name: Bangalore Board Games Meetup
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=board+games
+  category: social / interest communities
+  auth_required: false
+  enabled: true
+  notes: Meetup board games search
+- id: bangalore_book_clubs
+  name: Bangalore Book Clubs
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=book+club
+  category: social / interest communities
+  auth_required: false
+  enabled: true
+  notes: Meetup books search
+- id: bangalore_design_community
+  name: Bangalore Design Community
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=design
+  category: social / interest communities
+  auth_required: false
+  enabled: true
+  notes: Meetup design search
+- id: bangalore_ux_meetup
+  name: Bangalore UX Meetup
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=ux
+  category: social / interest communities
+  auth_required: false
+  enabled: true
+  notes: Meetup UX search
+- id: bangalore_product_management_meetup
+  name: Bangalore Product Management Meetup
+  tier: 1
+  url: https://www.meetup.com/find/?location=in--Bengaluru&keywords=product+management
+  category: social / interest communities
+  auth_required: false
+  enabled: true
+  notes: Meetup PM search

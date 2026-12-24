@@ -1,0 +1,246 @@
+No.,Name,Category,URL,Tier,Auth_Required,Enabled,Source_List,Notes
+1,BookMyShow,Entertainment,https://in.bookmyshow.com/explore/events-bengaluru,3,False,True,Original CSV,Entertainment & concerts
+2,District by Zomato,Entertainment,https://www.district.in/events/,3,False,True,Original CSV,Includes Paytm Insider
+3,AllEvents,General,https://allevents.in/bangalore,2,False,True,Original CSV,General Bengaluru events
+4,Eventbrite,General,https://www.eventbrite.com/d/india--bengaluru/events/,1,False,True,Original CSV,Public API / JSON-LD
+5,Meetup,Community,https://www.meetup.com/find/?location=in--Bengaluru,1,False,True,Original CSV,GraphQL / JSON-LD
+6,Townscript,General / Sports,https://www.townscript.com/in/bangalore,3,False,True,Original CSV,JS-rendered
+7,HighApe,Entertainment,https://highape.com/bangalore,3,False,True,Original CSV,Nightlife & general
+8,Skillbox,Music / Nightlife,https://www.skillboxes.com/events/city/bangalore,3,False,True,Original CSV,Music & nightlife
+9,Urbanaut,Experiences,https://urbanaut.app/,3,False,True,Original CSV,Curated experiences
+10,Luma,Tech / Startup,https://lu.ma/bangalore,1,False,True,Original CSV,Cursor pagination + category slugs
+11,Eventsflare,General,https://eventsflare.com/,2,False,True,Original CSV,General
+12,Eventz,General,https://eventz.in/,2,False,True,Original CSV,General
+13,MeraEvents,General,https://www.meraevents.com/bangalore,3,False,True,Original CSV,JS-rendered
+14,Explara,General,https://in.explara.com/,2,False,True,Original CSV,General
+15,Paytm Insider (now District),Entertainment,https://www.district.in/events/,3,False,True,Original CSV,Merged into District by Zomato
+16,Ticketgenie,Entertainment,https://www.ticketgenie.in/,3,False,True,Original CSV,Sports & events
+17,Ticgetz,General,https://ticgetz.com/,2,False,True,Original CSV,Ticketing
+18,TicketsQue,General,https://www.ticketsque.com/,2,False,True,Original CSV,Ticketing
+19,BLR Connect,Bengaluru event aggregators,https://blrconnect.com/,2,False,False,Original CSV,Domain unreachable in test
+20,LURU,Bengaluru event aggregators,https://luru.app/,2,False,True,Original CSV,Local listings
+21,BLR.today,Bengaluru event aggregators,https://blr.today/,2,False,True,Original CSV,Bengaluru calendar
+22,Putting Scene,Bengaluru event aggregators,https://puttingscene.com/,2,False,True,Original CSV,Local events
+23,Offlyn,Bengaluru event aggregators,https://offlyn.club/,2,False,False,Original CSV,Domain unreachable in test
+24,Tonight.is,Entertainment,https://tonight.is/,2,False,True,Original CSV,Local events
+25,Spotinga,General,https://spotinga.com/,2,False,True,Original CSV,Local events
+26,Indiaeve,General,https://indiaeve.com/,2,False,True,Original CSV,India events
+27,inTicket,General,https://inticket.in/,2,False,True,Original CSV,Ticketing
+28,Reticket,General,https://reticket.in/,2,False,True,Original CSV,Ticketing
+29,eSanchari,General,https://esanchari.com/,2,False,True,Original CSV,Local events
+30,Devfolio,Hackathons,https://devfolio.co/hackathons,1,False,True,Original CSV,Hackathon API
+31,Unstop,Hackathons,https://unstop.com/hackathons,1,False,True,Original CSV,Hackathon API
+32,HackerEarth,Hackathons,https://www.hackerearth.com/challenges/,4,True,True,Original CSV,Auth-gated challenges
+33,Hack2Skill,Hackathons,https://hack2skill.com/,2,False,True,Original CSV,Hackathons
+34,MLH (Major League Hacking),Hackathons,https://mlh.io/seasons/2026/events,2,False,True,Original CSV,Student hackathons
+35,DoraHacks,Hackathons,https://dorahacks.io/hackathon,1,False,True,Original CSV,Web3 & tech hackathons
+36,HackQuest,Hackathons,https://www.hackquest.io/,2,False,True,Original CSV,Hackathons
+37,GDG Community,Tech / open-source communities,https://gdg.community.dev/gdg-bangalore/,1,False,True,Original CSV,GDG Bengaluru Bevy API
+38,Google Developer Groups,Tech / open-source communities,https://gdg.community.dev/gdg-bangalore/,1,False,True,Original CSV,Alias of GDG Bengaluru
+39,Microsoft Reactor,Company / developer event channels,https://developer.microsoft.com/en-us/reactor/,1,False,True,Original CSV,Global & BLR Reactor
+40,AWS User Groups,Company / developer event channels,https://www.meetup.com/awsugblr/,1,False,True,Original CSV,AWS UG Bengaluru
+41,AI Tinkerers,Tech / open-source communities,https://bengaluru.aitinkerers.org/,2,False,True,Original CSV,AI builder meetups
+42,Lu.ma,Tech / Startup,https://lu.ma/bangalore,1,False,True,Original CSV,Alias of Luma
+43,LinkedIn Events,Company / developer event channels,https://www.linkedin.com/events/,4,True,True,Original CSV,Session-gated login
+44,GitHub Events,Company / developer event channels,https://github.com/events,1,False,True,Original CSV,Official GitHub events
+45,Dev.to,Tech / open-source communities,https://dev.to/,2,False,True,Original CSV,Community posts/events
+46,Hugging Face,Tech / open-source communities,https://huggingface.co/events,2,False,True,Original CSV,AI community events
+47,Sessionize,Tech / open-source communities,https://sessionize.com/,1,False,True,Original CSV,CFPs & tech conferences
+48,Confs.tech,Tech / open-source communities,https://confs.tech/,1,False,True,Original CSV,Open-source conf feed
+49,TechEvents.online,Tech / open-source communities,https://techevents.online/,2,False,True,Original CSV,Tech event directory
+50,10times,Business / Expos,https://10times.com/bangalore-in,3,False,True,Original CSV,Business expos & trade shows
+51,Startup Grind,Startup / product / founder communities,https://www.startupgrind.com/bangalore/,2,False,True,Original CSV,Bengaluru chapter
+52,TiE Bangalore,Startup / product / founder communities,https://bangalore.tie.org/events/,2,False,True,Original CSV,Founder & startup chapter
+53,Headstart Network,Startup / product / founder communities,https://headstart.in/events,2,False,True,Original CSV,Startup ecosystem events
+54,Nasscom,Startup / product / founder communities,https://nasscom.in/events,2,False,True,Original CSV,Industry tech events
+55,F6S,Startup / product / founder communities,https://www.f6s.com/events,2,False,True,Original CSV,Cloudflare-protected startup site
+56,Startup India,Startup / product / founder communities,https://www.startupindia.gov.in/,2,False,True,Original CSV,Govt startup portal
+57,Entrepreneur First,Startup / product / founder communities,https://www.joinef.com/events/,2,False,True,Original CSV,EF events
+58,Y Combinator Events,Startup / product / founder communities,https://www.ycombinator.com/events,2,False,True,Original CSV,YC events
+59,Google for Startups,Startup / product / founder communities,https://startup.google.com/events/,2,False,True,Original CSV,Startup programs
+60,LinkedIn,Company / developer event channels,https://www.linkedin.com/events/,4,True,True,Original CSV,Alias of LinkedIn Events
+61,B2Bangalore,Bengaluru event aggregators,https://b2bangalore.com/,2,False,True,Original CSV,Bengaluru events aggregator
+62,The Product Folks,Startup / product / founder communities,https://www.theproductfolks.com/events,2,False,True,Original CSV,PM community events
+63,SaaSBoomi,Startup / product / founder communities,https://saasboomi.org/events/,2,False,True,Original CSV,SaaS founder events
+64,Product Hunt,Startup / product / founder communities,https://www.producthunt.com/,4,True,True,Original CSV,Community meetups
+65,ADPList,Social / interest communities,https://adplist.org/events,2,False,True,Original CSV,Design & mentorship events
+66,Playo,Sports,https://playo.co/,3,False,True,Original CSV,Sports & games
+67,Bangalore Weekend Hangout,Social / interest communities,https://www.meetup.com/find/?location=in--Bengaluru,2,False,True,Original CSV,Local weekend meetups
+68,Insider Communities,Entertainment,https://www.district.in/events/,3,False,True,Original CSV,Merged into District by Zomato
+69,Thrillophilia,Experiences,https://www.thrillophilia.com/cities/bangalore,2,False,True,Original CSV,Outdoor & activities
+70,District,Entertainment,https://www.district.in/events/,3,False,True,Original CSV,Alias of District by Zomato
+71,Tripadvisor,Experiences,https://www.tripadvisor.in/Attractions-g297628-Activities-Bengaluru_Bangalore_District_Karnataka.html,3,False,True,Original CSV,Local tours & experiences
+72,Fever,Experiences,https://feverup.com/,3,False,True,Original CSV,Curated experiences
+73,Klook,Experiences,https://www.klook.com/en-IN/city/49-bangalore-things-to-do/,3,False,True,Original CSV,Activities & ticketing
+74,Insider,Entertainment,https://www.district.in/events/,3,False,True,Original CSV,Merged into District by Zomato
+75,Paytm Events,Entertainment,https://www.district.in/events/,3,False,True,Original CSV,Merged into District by Zomato
+76,Bandsintown,Music / Nightlife,https://www.bandsintown.com/c/bengaluru-india,3,False,True,Original CSV,Live concerts
+77,Songkick,Music / Nightlife,https://www.songkick.com/metro-areas/29413-india-bengaluru,3,False,True,Original CSV,Live concerts
+78,Resident Advisor,Music / Nightlife,https://ra.co/events/in/bengaluru,3,False,True,Original CSV,Electronic music & club nights
+79,Ticketmaster,Entertainment,https://www.ticketmaster.in/,3,False,False,Original CSV,DNS unresolved in test
+80,Dice,Music / Nightlife,https://dice.fm/,3,False,True,Original CSV,Live music & gigs
+81,GigLife,Music / Nightlife,https://giglife.in/,3,False,True,Original CSV,Live gigs
+82,Sortmyscene,Music / Nightlife,https://www.sortmyscene.com/,3,False,True,Original CSV,Nightlife & club events
+83,Dare2Compete,Hackathons,https://unstop.com/hackathons,1,False,True,Original CSV,Rebranded to Unstop
+84,AICTE,Students / Academic,https://www.aicte-india.org/,2,False,False,Original CSV,Failed 3 attempts in test
+85,Internshala,Students / Academic,https://internshala.com/,4,True,True,Original CSV,Auth-gated student portal
+86,CollegeDunia,Students / Academic,https://collegedunia.com/,2,False,True,Original CSV,College fests
+87,Youth4work,Students / Academic,https://www.youth4work.com/,2,False,True,Original CSV,Student competitions
+88,IEEE,Tech / open-source communities,https://events.vtools.ieee.org/,2,False,True,Original CSV,IEEE vTools events
+89,ACM,Tech / open-source communities,https://www.acm.org/conferences,2,False,True,Original CSV,ACM conferences
+90,NSS,Students / Academic,https://nss.gov.in/,2,False,True,Original CSV,National Service Scheme
+91,Bhaago India,Sports,https://www.bhaagoindia.com/,2,False,True,Original CSV,Running & marathons
+92,Strava Clubs,Sports,https://www.strava.com/clubs,4,True,True,Original CSV,Auth-gated running clubs
+93,India Running,Sports,https://www.indiarunning.com/,2,False,True,Original CSV,Marathons & runs
+94,Townscript Sports,Sports,https://www.townscript.com/in/bangalore/sports,3,False,True,Original CSV,Sports listings
+95,EventsHigh,General,https://www.eventshigh.com/,2,False,True,Original CSV,General events
+96,EventAlways,Business / Expos,https://www.eventalways.com/bangalore,2,False,True,Original CSV,Exhibitions & events
+97,TradeIndia Events,Business / Expos,https://www.tradeindia.com/tradeshows/,2,False,True,Original CSV,Trade shows & expos
+98,Conference Alerts,Academic / Conferences,https://conferencealerts.com/country-listing?country=India,2,False,True,Original CSV,Academic conferences
+99,AllConferenceAlert,Academic / Conferences,https://www.allconferencealert.com/bangalore.html,2,False,True,Original CSV,Academic conferences
+100,World Conference Alerts,Academic / Conferences,https://www.worldconferencealerts.com/india/bangalore,2,False,True,Original CSV,Academic conferences
+101,Eventful,General,https://eventful.com/,2,False,False,Original CSV,Domain unreachable in test
+102,Eventswow,General,https://eventswow.com/,2,False,True,Original CSV,General
+103,Event Listings India,General,https://eventlistingsindia.com/,2,False,False,Original CSV,Domain unreachable in test
+104,Events in India,General,https://eventsinindia.com/,2,False,False,Original CSV,Domain unreachable in test
+105,WhatsHot,Entertainment,https://www.whatshot.in/bangalore,3,False,True,Original CSV,JS-rendered lifestyle
+106,HighApe Bangalore,Entertainment,https://highape.com/bangalore,3,False,True,Original CSV,Alias of HighApe
+107,Meetup Bangalore,Community,https://www.meetup.com/find/?location=in--Bengaluru,1,False,True,Original CSV,Alias of Meetup
+108,BookMyShow Bengaluru,Entertainment,https://in.bookmyshow.com/explore/events-bengaluru,3,False,True,Original CSV,Alias of BookMyShow
+109,AllEvents Bangalore,General,https://allevents.in/bangalore,2,False,True,Original CSV,Alias of AllEvents
+110,Ooru,Bengaluru event aggregators,https://www.ooru.org/,2,False,True,New Additions,Bengaluru event aggregator
+111,Hangout.in,Bengaluru event aggregators,https://www.hangout.in/,2,False,True,New Additions,Bengaluru hangouts
+112,BLR.today – Event Calendars,Bengaluru event aggregators,https://blr.today/,2,False,True,New Additions,Bengaluru event calendars
+113,Matchroom,Bengaluru event aggregators,https://matchroom.in/,2,False,True,New Additions,Bengaluru event aggregator
+114,Eventz Bengaluru,Bengaluru event aggregators,https://eventz.in/,2,False,True,New Additions,Bengaluru event listings
+115,CEDAT Events,Bengaluru event aggregators,https://lu.ma/cedat,1,False,True,New Additions,High-signal Luma organizer
+116,Bangalore Events – WhatsApp groups,Bengaluru event aggregators,,4,True,False,New Additions,Unscrapeable private WhatsApp group
+117,Bangalore Events – Telegram channels,Bengaluru event aggregators,,4,True,False,New Additions,Unscrapeable private Telegram channel
+118,Bangalore Events – Instagram pages,Bengaluru event aggregators,https://www.instagram.com/,4,True,False,New Additions,Auth/anti-bot Instagram feed
+119,Microsoft Learn Events,Company / developer event channels,https://events.microsoft.com/,3,False,True,New Additions,JS-heavy portal
+120,Microsoft Tech Community Events,Company / developer event channels,https://techcommunity.microsoft.com/t5/custom/page/page-id/Events,3,False,True,New Additions,JS-heavy portal
+121,Google for Developers Events,Company / developer event channels,https://developers.google.com/events,3,False,True,New Additions,Google dev events
+122,Google Developer Groups (GDG) Bengaluru,Company / developer event channels,https://gdg.community.dev/gdg-bangalore/,1,False,True,New Additions,GDG Bengaluru chapter
+123,Google Cloud Community – Bengaluru,Company / developer event channels,https://gdg.community.dev/gdg-cloud-bengaluru/,1,False,True,New Additions,GDG Cloud Bengaluru
+124,Google Cloud Skills Boost Events,Company / developer event channels,https://cloud.google.com/events,3,False,True,New Additions,Google Cloud events
+125,AWS Events,Company / developer event channels,https://aws.amazon.com/events/,3,False,True,New Additions,Corporate events portal
+126,AWS User Group Bengaluru,Company / developer event channels,https://www.meetup.com/awsugblr/,1,False,True,New Additions,Meetup chapter
+127,AWS Community Day Bengaluru,Company / developer event channels,https://awscommunityday.in/,2,False,True,New Additions,Annual community conference
+128,IBM Community Events,Company / developer event channels,https://community.ibm.com/community/user/events,3,False,True,New Additions,Corporate events
+129,IBM Developer Events,Company / developer event channels,https://developer.ibm.com/events/,3,False,True,New Additions,Corporate events
+130,Oracle Events,Company / developer event channels,https://www.oracle.com/events/,3,False,True,New Additions,Corporate events
+131,Oracle Developer Community,Company / developer event channels,https://developer.oracle.com/,3,False,True,New Additions,Developer portal
+132,Salesforce Events,Company / developer event channels,https://www.salesforce.com/events/,3,False,True,New Additions,Corporate events
+133,Salesforce Developer Group Bengaluru,Company / developer event channels,https://trailblazercommunitygroups.com/salesforce-developer-group-bengaluru-india/,1,False,True,New Additions,Trailblazer chapter
+134,GitHub Community,Company / developer event channels,https://github.com/orgs/community/discussions,3,False,True,New Additions,Community discussions
+135,NVIDIA Developer Events,Company / developer event channels,https://developer.nvidia.com/events,3,False,True,New Additions,AI/GPU developer events
+136,NVIDIA Deep Learning Institute Events,Company / developer event channels,https://www.nvidia.com/en-us/training/,3,False,True,New Additions,DLI workshops
+137,Intel Events,Company / developer event channels,https://www.intel.com/content/www/us/en/events/overview.html,3,False,True,New Additions,Corporate events
+138,Intel Developer Zone,Company / developer event channels,https://www.intel.com/content/www/us/en/developer/overview.html,3,False,True,New Additions,Developer events
+139,Cisco Events,Company / developer event channels,https://www.cisco.com/c/en/us/about/events.html,3,False,True,New Additions,Corporate events
+140,Cisco DevNet Events,Company / developer event channels,https://developer.cisco.com/events/,3,False,True,New Additions,DevNet events
+141,Red Hat Events,Company / developer event channels,https://www.redhat.com/en/events,3,False,True,New Additions,Corporate events
+142,Red Hat Developer Events,Company / developer event channels,https://developers.redhat.com/events,3,False,True,New Additions,Developer events
+143,SAP Community Events,Company / developer event channels,https://community.sap.com/t5/events/ct-p/events,3,False,True,New Additions,Community events
+144,Atlassian Community Events,Company / developer event channels,https://ace.atlassian.com/,1,False,True,New Additions,Bevy API
+145,Atlassian Community Bengaluru,Company / developer event channels,https://ace.atlassian.com/bangalore/,1,False,True,New Additions,Bengaluru Bevy chapter
+146,MongoDB Events,Company / developer event channels,https://www.mongodb.com/events,3,False,True,New Additions,Corporate events
+147,MongoDB User Group Bengaluru,Company / developer event channels,https://www.meetup.com/bengaluru-mongodb-user-group/,1,False,True,New Additions,Meetup chapter
+148,Databricks Events,Company / developer event channels,https://www.databricks.com/events,3,False,True,New Additions,Corporate events
+149,Snowflake Events,Company / developer event channels,https://www.snowflake.com/en/events/,3,False,True,New Additions,Corporate events
+150,Elastic Events,Company / developer event channels,https://www.elastic.co/events,3,False,True,New Additions,Corporate events
+151,Elastic User Group Bengaluru,Company / developer event channels,https://community.elastic.co/bengaluru/,1,False,True,New Additions,Bevy chapter
+152,Postman Events,Company / developer event channels,https://www.postman.com/events/,3,False,True,New Additions,Developer events
+153,Postman Community,Company / developer event channels,https://community.postman.com/,3,False,True,New Additions,Community forum/events
+154,Cloudflare Events,Company / developer event channels,https://www.cloudflare.com/events/,3,False,True,New Additions,Corporate events
+155,DigitalOcean Events,Company / developer event channels,https://www.digitalocean.com/events,3,False,True,New Additions,Developer events
+156,Vercel Events,Company / developer event channels,https://vercel.com/events,3,False,True,New Additions,Developer events
+157,Supabase Community Events,Company / developer event channels,https://supabase.com/events,3,False,True,New Additions,Community events
+158,Docker Community Events,Company / developer event channels,https://events.docker.com/,3,False,True,New Additions,Bevy/community events
+159,Kubernetes Community Events,Company / developer event channels,https://kubernetes.io/community/,1,False,True,New Additions,Community events
+160,CNCF Events,Company / developer event channels,https://events.linuxfoundation.org/,1,False,True,New Additions,LF / CNCF events
+161,HashiCorp Events,Company / developer event channels,https://www.hashicorp.com/events,3,False,True,New Additions,Corporate events
+162,JetBrains Events,Company / developer event channels,https://www.jetbrains.com/events/,3,False,True,New Additions,Developer events
+163,Figma Events,Company / developer event channels,https://www.figma.com/events/,3,False,True,New Additions,Design events
+164,Canva Events,Company / developer event channels,https://www.canva.com/events/,3,False,True,New Additions,Design events
+165,Meta for Developers Events,Company / developer event channels,https://developers.facebook.com/events/,3,False,True,New Additions,Developer events
+166,Meta Developer Circles / Community channels,Company / developer event channels,https://developers.facebook.com/community/,3,False,False,New Additions,Mostly deprecated/Facebook-gated
+167,Flipkart GRiD / Flipkart Tech Events,Company / developer event channels,https://www.flipkartcareers.com/,3,False,True,New Additions,Annual tech/hackathon events
+168,PhonePe Tech Events,Company / developer event channels,https://tech.phonepe.com/,3,False,True,New Additions,Engineering blog/events
+169,Razorpay Tech Events,Company / developer event channels,https://engineering.razorpay.com/,3,False,True,New Additions,Engineering blog/events
+170,Swiggy Tech Events,Company / developer event channels,https://bytes.swiggy.com/,3,False,True,New Additions,Engineering blog/events
+171,Walmart Global Tech Events,Company / developer event channels,https://tech.walmart.com/,3,False,True,New Additions,Corporate tech events
+172,Infosys Events,Company / developer event channels,https://www.infosys.com/newsroom/events.html,3,False,True,New Additions,Corporate events
+173,TCS Events,Company / developer event channels,https://www.tcs.com/events,3,False,True,New Additions,Corporate events
+174,Wipro Events,Company / developer event channels,https://www.wipro.com/events/,3,False,True,New Additions,Corporate events
+175,Accenture Events,Company / developer event channels,https://www.accenture.com/in-en/about/events-index,3,False,True,New Additions,Corporate events
+176,Deloitte Events,Company / developer event channels,https://www.deloitte.com/global/en/events.html,3,False,True,New Additions,Corporate events
+177,Thoughtworks Events,Company / developer event channels,https://www.thoughtworks.com/en-in/about-us/events,3,False,True,New Additions,Tech & GeekNight events
+178,Samsung Developer Events,Company / developer event channels,https://developer.samsung.com/events,3,False,True,New Additions,Developer events
+179,Qualcomm Developer Events,Company / developer event channels,https://www.qualcomm.com/developer/events,3,False,True,New Additions,Developer events
+180,FOSS United Bengaluru,Tech / open-source communities,https://fossunited.org/c/bengaluru,1,False,True,New Additions,High-signal FOSS meetups
+181,HasGeek,Tech / open-source communities,https://hasgeek.com/,1,False,True,New Additions,High-signal Bengaluru tech confs
+182,Rootconf,Tech / open-source communities,https://rootconf.in/,1,False,True,New Additions,HasGeek systems conf
+183,PyCon India,Tech / open-source communities,https://in.pycon.org/,2,False,True,New Additions,Annual Python conference
+184,PyData Bengaluru,Tech / open-source communities,https://www.meetup.com/pydata-bangalore/,1,False,True,New Additions,Meetup chapter
+185,PyLadies Bengaluru,Tech / open-source communities,https://www.meetup.com/pyladies-bangalore/,1,False,True,New Additions,Meetup chapter
+186,Kubernetes Bangalore Meetup,Tech / open-source communities,https://www.meetup.com/kubernetes-bangalore/,1,False,True,New Additions,Meetup chapter
+187,CNCF Bengaluru,Tech / open-source communities,https://community.cncf.io/bengaluru/,1,False,True,New Additions,Bevy chapter
+188,OWASP Bangalore,Tech / open-source communities,https://owasp.org/www-chapter-bangalore/,2,False,True,New Additions,Cybersecurity chapter
+189,Null Bangalore,Tech / open-source communities,https://null.community/chapters/1-bangalore,2,False,True,New Additions,Open security community
+190,ISACA Bangalore Chapter,Tech / open-source communities,https://engage.isaca.org/bangalorechapter/home,2,False,True,New Additions,Security/governance chapter
+191,IEEE Bangalore Section,Tech / open-source communities,https://ieeebangalore.org/events/,2,False,True,New Additions,Local IEEE chapter
+192,ACM Bengaluru,Tech / open-source communities,https://www.acm.org/,2,False,True,New Additions,Local ACM chapter
+193,Linux User Group Bengaluru,Tech / open-source communities,https://www.ilug-blr.org/,2,False,True,New Additions,Open source community
+194,Mozilla India Community,Tech / open-source communities,https://community.mozilla.org/,2,False,True,New Additions,Open source community
+195,GDG Cloud Bengaluru,Tech / open-source communities,https://gdg.community.dev/gdg-cloud-bengaluru/,1,False,True,New Additions,Alias of Google Cloud Community Bengaluru
+196,AWS User Group Bengaluru Meetup,Tech / open-source communities,https://www.meetup.com/awsugblr/,1,False,True,New Additions,Alias of AWS UG Bengaluru
+197,Microsoft Reactor Bengaluru Meetup,Tech / open-source communities,https://www.meetup.com/microsoft-reactor-bengaluru/,1,False,True,New Additions,Meetup chapter
+198,IBM AI Developer Accelerator – Bengaluru,Tech / open-source communities,https://developer.ibm.com/events/,3,False,True,New Additions,Bengaluru AI accelerator
+199,Bangalore AI Developers Group,Tech / open-source communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=AI,1,False,True,New Additions,Meetup AI search
+200,AI.Bharath.CLUB – Bengaluru,Tech / open-source communities,https://lu.ma/bangalore,1,False,True,New Additions,Luma AI community
+201,Data Science Network – Bangalore,Tech / open-source communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=data+science,1,False,True,New Additions,Meetup DS search
+202,DARLing Meetup,Tech / open-source communities,https://www.meetup.com/find/?location=in--Bengaluru,1,False,True,New Additions,Meetup search
+203,Future of Data – Bangalore,Tech / open-source communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=data,1,False,True,New Additions,Meetup Data search
+204,Tech Insider Community – Bengaluru,Tech / open-source communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=tech,1,False,True,New Additions,Meetup Tech search
+205,DevOps + AI Bangalore,Tech / open-source communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=devops,1,False,True,New Additions,Meetup DevOps search
+206,eChai Ventures,Startup / product / founder communities,https://echai.ventures/cities/bengaluru,1,False,True,New Additions,High-signal startup meetups
+207,TiE Bangalore Events,Startup / product / founder communities,https://bangalore.tie.org/events/,2,False,True,New Additions,Founder & startup chapter
+208,Headstart Network Events,Startup / product / founder communities,https://headstart.in/events,2,False,True,New Additions,Startup ecosystem events
+209,The Product Folks Events,Startup / product / founder communities,https://www.theproductfolks.com/events,2,False,True,New Additions,PM community events
+210,SaaSBoomi Events,Startup / product / founder communities,https://saasboomi.org/events/,2,False,True,New Additions,SaaS founder events
+211,Startup Grind Bengaluru,Startup / product / founder communities,https://www.startupgrind.com/bangalore/,2,False,True,New Additions,Bengaluru chapter
+212,NASSCOM Events,Startup / product / founder communities,https://nasscom.in/events,2,False,True,New Additions,Industry tech events
+213,F6S Events,Startup / product / founder communities,https://www.f6s.com/events,2,False,True,New Additions,Cloudflare-protected startup site
+214,Google for Startups Events,Startup / product / founder communities,https://startup.google.com/events/,2,False,True,New Additions,Startup programs
+215,Entrepreneur First Events,Startup / product / founder communities,https://www.joinef.com/events/,2,False,True,New Additions,EF events
+216,Startup India Events,Startup / product / founder communities,https://www.startupindia.gov.in/,2,False,True,New Additions,Govt startup portal
+217,Global Startups Club,Startup / product / founder communities,https://www.globalstartupsclub.com/,2,False,True,New Additions,Startup networking
+218,StartLabs,Startup / product / founder communities,https://startlabs.in/,2,False,True,New Additions,Startup community
+219,BACH – Bengaluru,Startup / product / founder communities,https://lu.ma/bangalore,1,False,True,New Additions,Bengaluru founder community
+220,CEDAT Startup Community,Startup / product / founder communities,https://lu.ma/cedat,1,False,True,New Additions,Alias of CEDAT Events
+221,Kaarya Events,Coworking / venues / community spaces,https://kaarya.in/,3,False,True,New Additions,Coworking space events
+222,away.center Events,Coworking / venues / community spaces,https://away.center/,3,False,True,New Additions,Community space
+223,91springboard Events,Coworking / venues / community spaces,https://www.91springboard.com/events/,3,False,True,New Additions,Coworking hub events
+224,WeWork India Events,Coworking / venues / community spaces,https://wework.co.in/events,3,False,True,New Additions,Coworking hub events
+225,BHIVE Events,Coworking / venues / community spaces,https://bhiveworkspace.com/events/,3,False,True,New Additions,Coworking hub events
+226,IndiQube Events,Coworking / venues / community spaces,https://indiqube.com/,3,False,True,New Additions,Coworking hub
+227,The Executive Centre Events,Coworking / venues / community spaces,https://www.executivecentre.com/en-in/events/,3,False,True,New Additions,Workspace events
+228,Bangalore International Centre Events,Coworking / venues / community spaces,https://bangaloreinternationalcentre.org/events/,2,False,True,New Additions,High-signal talks & culture
+229,Jagriti Theatre Events,Coworking / venues / community spaces,https://www.jagrititheatre.com/,2,False,True,New Additions,Theatre & live performances
+230,Ranga Shankara Events,Coworking / venues / community spaces,https://www.rangashankara.org/,2,False,True,New Additions,Theatre & cultural events
+231,Atta Galatta Events,Coworking / venues / community spaces,https://www.attagalatta.com/events/,2,False,True,New Additions,Bookstore & cultural hub
+232,Champaca Events,Coworking / venues / community spaces,https://champaca.in/pages/events,2,False,True,New Additions,Bookstore & literary events
+233,Lahe Lahe Events,Coworking / venues / community spaces,https://www.lahelahe.com/,2,False,True,New Additions,Indiranagar community space
+234,The Humming Tree Events,Coworking / venues / community spaces,https://thehummingtree.com/,2,False,True,New Additions,Live music venue
+235,Cubbon Reads,Social / interest communities,https://www.instagram.com/cubbonreads/,4,True,False,New Additions,Instagram-only community
+236,Bangalore Chess Club,Social / interest communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=chess,1,False,True,New Additions,Meetup chess search
+237,Indiranagar Run Club,Social / interest communities,https://www.instagram.com/indiranagarrunclub/,4,True,False,New Additions,Instagram-only community
+238,Stride Run Club Bengaluru,Social / interest communities,https://www.instagram.com/,4,True,False,New Additions,Instagram-only community
+239,Agara Walks,Social / interest communities,https://www.instagram.com/,4,True,False,New Additions,Instagram-only community
+240,Bangalore Photography Group,Social / interest communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=photography,1,False,True,New Additions,Meetup photo search
+241,Bangalore Board Games Meetup,Social / interest communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=board+games,1,False,True,New Additions,Meetup board games search
+242,Bangalore Book Clubs,Social / interest communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=book+club,1,False,True,New Additions,Meetup books search
+243,Bangalore Design Community,Social / interest communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=design,1,False,True,New Additions,Meetup design search
+244,Bangalore UX Meetup,Social / interest communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=ux,1,False,True,New Additions,Meetup UX search
+245,Bangalore Product Management Meetup,Social / interest communities,https://www.meetup.com/find/?location=in--Bengaluru&keywords=product+management,1,False,True,New Additions,Meetup PM search

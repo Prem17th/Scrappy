@@ -1,0 +1,15 @@
+*.db
+*.sqlite*
+events_export.csv
+events_export.json
+sessions/
+.env
+.env.*
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.DS_Store
