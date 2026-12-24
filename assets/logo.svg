@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 132" width="700" height="132" role="img" aria-label="SCRAPPY">
+  <defs>
+    <linearGradient id="scrappy-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E07A5F" />
+      <stop offset="50%" stop-color="#F2CC8F" />
+      <stop offset="100%" stop-color="#F8F5EE" />
+    </linearGradient>
+  </defs>
+  <g fill="url(#scrappy-grad)" font-family="'Cascadia Mono', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="18.5" font-weight="700">
+    <text x="14" y="24" xml:space="preserve">███████╗ ██████╗██████╗  █████╗ ██████╗ ██████╗ ██╗   ██╗</text>
+    <text x="14" y="43" xml:space="preserve">██╔════╝██╔════╝██╔══██╗██╔══██╗██╔══██╗██╔══██╗╚██╗ ██╔╝</text>
+    <text x="14" y="62" xml:space="preserve">███████╗██║     ██████╔╝███████║██████╔╝██████╔╝ ╚████╔╝ </text>
+    <text x="14" y="81" xml:space="preserve">╚════██║██║     ██╔══██╗██╔══██║██╔═══╝ ██╔═══╝   ╚██╔╝  </text>
+    <text x="14" y="100" xml:space="preserve">███████║╚██████╗██║  ██║██║  ██║██║     ██║        ██║   </text>
+    <text x="14" y="119" xml:space="preserve">╚══════╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝        ╚═╝   </text>
+  </g>
+</svg>
