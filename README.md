@@ -14,6 +14,7 @@
 
 ```bash
 pip install git+https://github.com/Prem17th/Scrappy.git
+python -m patchright install chromium
 ```
 
 ## Commands
