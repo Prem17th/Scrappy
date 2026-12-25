@@ -1,8 +1,6 @@
 from __future__ import annotations
 
 import asyncio
-import subprocess
-import sys
 from typing import Any
 from urllib.parse import urljoin
 
@@ -127,20 +125,7 @@ async def fetch_tier3_batch(platforms: list[dict], concurrency: int = 3, per_sit
     results: dict[str, list[dict]] = {}
 
     async with async_playwright() as p:
-        try:
-            browser = await p.chromium.launch(headless=True)
-        except Exception as exc:
-            msg = str(exc)
-            if "Executable doesn't exist" not in msg and "patchright install" not in msg:
-                print(f"[Tier 3] Skipped — run: python -m patchright install chromium", flush=True)
-                return {pl["id"]: [] for pl in platforms}
-            print("[Tier 3] Chromium browser not found. Attempting one-time install...", flush=True)
-            subprocess.run([sys.executable, "-m", "patchright", "install", "chromium"], check=False)
-            try:
-                browser = await p.chromium.launch(headless=True)
-            except Exception:
-                print("[Tier 3] Skipped — run: python -m patchright install chromium", flush=True)
-                return {pl["id"]: [] for pl in platforms}
+        browser = await p.chromium.launch(headless=True)
         try:
             async def _worker(plat: dict):
                 ad = Tier3BrowserAdapter(plat)
